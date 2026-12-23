@@ -1,0 +1,281 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6AFA5C1A0DE0000000000014 /* MWDATCore in Frameworks */ = {isa = PBXBuildFile; productRef = 6AFA5C1A0DE000000000001E /* MWDATCore */; };
+		6AFA5C1A0DE0000000000015 /* MWDATCamera in Frameworks */ = {isa = PBXBuildFile; productRef = 6AFA5C1A0DE000000000001F /* MWDATCamera */; };
+		6AFA5C1A0DE0000000000016 /* GafasCore in Frameworks */ = {isa = PBXBuildFile; productRef = 6AFA5C1A0DE0000000000020 /* GafasCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6AFA5C1A0DE0000000000002 /* Gafas.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Gafas.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6AFA5C1A0DE0000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6AFA5C1A0DE0000000000004 /* Gafas.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Gafas.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6AFA5C1A0DE0000000000005 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6AFA5C1A0DE0000000000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6AFA5C1A0DE0000000000014 /* MWDATCore in Frameworks */,
+				6AFA5C1A0DE0000000000015 /* MWDATCamera in Frameworks */,
+				6AFA5C1A0DE0000000000016 /* GafasCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6AFA5C1A0DE0000000000007 = {
+			isa = PBXGroup;
+			children = (
+				6AFA5C1A0DE0000000000005 /* App */,
+				6AFA5C1A0DE0000000000008 /* Config */,
+				6AFA5C1A0DE0000000000009 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6AFA5C1A0DE0000000000008 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				6AFA5C1A0DE0000000000003 /* Info.plist */,
+				6AFA5C1A0DE0000000000004 /* Gafas.entitlements */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		6AFA5C1A0DE0000000000009 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6AFA5C1A0DE0000000000002 /* Gafas.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6AFA5C1A0DE000000000000A /* Gafas */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6AFA5C1A0DE000000000000E /* Build configuration list for PBXNativeTarget "Gafas" */;
+			buildPhases = (
+				6AFA5C1A0DE000000000000B /* Sources */,
+				6AFA5C1A0DE0000000000006 /* Frameworks */,
+				6AFA5C1A0DE000000000000C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6AFA5C1A0DE0000000000005 /* App */,
+			);
+			name = Gafas;
+			packageProductDependencies = (
+				6AFA5C1A0DE000000000001E /* MWDATCore */,
+				6AFA5C1A0DE000000000001F /* MWDATCamera */,
+				6AFA5C1A0DE0000000000020 /* GafasCore */,
+			);
+			productName = Gafas;
+			productReference = 6AFA5C1A0DE0000000000002 /* Gafas.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6AFA5C1A0DE0000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+			};
+			buildConfigurationList = 6AFA5C1A0DE000000000000D /* Build configuration list for PBXProject "Gafas" */;
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				es,
+				Base,
+			);
+			mainGroup = 6AFA5C1A0DE0000000000007;
+			packageReferences = (
+				6AFA5C1A0DE0000000000028 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */,
+				6AFA5C1A0DE0000000000029 /* XCLocalSwiftPackageReference "GafasCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6AFA5C1A0DE0000000000009 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6AFA5C1A0DE000000000000A /* Gafas */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6AFA5C1A0DE000000000000C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6AFA5C1A0DE000000000000B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6AFA5C1A0DE000000000000F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 0.1;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6AFA5C1A0DE0000000000010 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 0.1;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6AFA5C1A0DE0000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QZ4QD8246J;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.omarsantiago.gafas;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6AFA5C1A0DE0000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QZ4QD8246J;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.omarsantiago.gafas;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6AFA5C1A0DE000000000000D /* Build configuration list for PBXProject "Gafas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6AFA5C1A0DE000000000000F /* Debug */,
+				6AFA5C1A0DE0000000000010 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6AFA5C1A0DE000000000000E /* Build configuration list for PBXNativeTarget "Gafas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6AFA5C1A0DE0000000000011 /* Debug */,
+				6AFA5C1A0DE0000000000012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		6AFA5C1A0DE0000000000029 /* XCLocalSwiftPackageReference "GafasCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = GafasCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6AFA5C1A0DE0000000000028 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/meta/meta-wearables-dat-ios";
+			requirement = {
+				kind = exactVersion;
+				version = 1.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6AFA5C1A0DE000000000001E /* MWDATCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6AFA5C1A0DE0000000000028 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCore;
+		};
+		6AFA5C1A0DE000000000001F /* MWDATCamera */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6AFA5C1A0DE0000000000028 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCamera;
+		};
+		6AFA5C1A0DE0000000000020 /* GafasCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GafasCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6AFA5C1A0DE0000000000001 /* Project object */;
+}
